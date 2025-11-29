@@ -1,0 +1,13 @@
+env: ${environment}
+
+databse: 
+  host: ${db_host}
+  port: ${db_port}
+  name: ${db_name}
+  username: ${db_user}
+  passsword: ${db_password}
+
+  etl:
+    batch_size: 2000
+  source_schema: staging
+  target_schema: analytics  
